@@ -5,10 +5,19 @@ __pycache__
 *.pyo
 *.pyd
 .ipynb_checkpoints
+*.ipynb
 .env
 .venv
 env/
 venv/
 *.log
+.nojekyll
 web-statis-voice-detection/
+note/
+backend/crawling/
+backend/main/images/
+backend/main/train_cnn_model.py
+data/hasil_ekstraksi/
+hasil_ekstraksi/file_ekstraksi.csv
+update_dataset_and_features.py
 
